@@ -1,0 +1,1 @@
+</main><footer><p style='text-align:center;margin-top:2rem'>Simple Shop • built with PHP</p></footer></body></html>
